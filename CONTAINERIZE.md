@@ -26,3 +26,4 @@ boot + healthcheck only (DB not smoke-tested). db_driver: sqlite. Never migrate/
 
 Smoke results: 2026-11-21T02:08:25+07:00 boot=PASS http=n/a (no HTTP server) db=not verified (no read-only CLI for go; health endpoint only)
 Smoke results: 2026-11-21T15:02:16+07:00 boot=PASS http=n/a (no HTTP server) db=skipped (legacy mysqli app; pgsql not supported without a code rewrite)
+Smoke results: 2026-11-21T21:40:22+07:00 boot=PASS http=n/a (no HTTP server) db=skipped (legacy mysqli app; pgsql not supported without a code rewrite)
